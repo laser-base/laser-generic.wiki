@@ -70,3 +70,4 @@ Known Limitations
 
 - Module-level docstrings are not currently promoted.
 - Certain datatypes or functions with generic names (e.g., ``seed``) may not propagate correctly.
+- `laser-core` is currently using RST for its doc strings and `laser-generic` has been ported to MD/MkDocs already, so it is necessary/desirable to make some mkdocs-compliancy changes to the `laser-core` doc strings since visually rendering is the priority for `laser-generic` whereas LLM-ingestability is the priority for `laser-core` at this time.
