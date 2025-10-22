@@ -1,6 +1,3 @@
-Promoting Docstrings from ``laser-core`` into ``laser-generic``
-==============================================================
-
 Problem Statement
 -----------------
 
