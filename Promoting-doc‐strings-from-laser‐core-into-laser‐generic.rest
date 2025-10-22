@@ -1,0 +1,68 @@
+Promoting Docstrings from ``laser-core`` into ``laser-generic``
+==============================================================
+
+Problem Statement
+-----------------
+
+We wanted to find a way to surface the docstrings defined in **``laser-core``** directly within **``laser-generic``**, so that both the ``help()`` output and the generated MkDocs documentation present a unified *“single canvas”* experience.
+
+Without this, users must frequently switch between the ``laser-core`` and ``laser-generic`` documentation and remember which module defines a particular class or function — which disrupts the reading flow and increases cognitive load.
+
+---
+
+Solution Options
+----------------
+
+1. Class Wrappers
+~~~~~~~~~~~~~~~~~
+
+One idea was to define thin wrapper classes in ``laser-generic`` that subclass objects from ``laser-core``.  
+For example::
+
+    from laser_core import LaserFrame
+
+    class LGLaserFrame(LaserFrame):
+        pass
+
+In this setup, the ``LGLaserFrame`` docstring automatically inherits that of ``LaserFrame``, so ``help(LGLaserFrame)`` displays the same documentation.
+
+**Advantages:**
+
+- Makes it possible to add ``laser-generic``–specific extensions or overrides to the base classes.
+
+**Disadvantages:**
+
+- Introduces new class names (e.g., ``LGLaserFrame``) that users must learn, rather than relying on the familiar ``LaserFrame``.
+- Forces an object-oriented abstraction where subclassing may not add real value.
+- Adds indirection that can confuse users exploring the API.
+
+2. Re-exporting
+~~~~~~~~~~~~~~~
+
+A simpler alternative is *re-exporting*: importing the desired classes and functions from ``laser-core`` and exposing them at the ``laser-generic`` package level.  
+
+For example, in ``laser_generic/__init__.py``::
+
+    from laser_core import LaserFrame, LaserReader
+
+    __all__ = ["LaserFrame", "LaserReader"]
+
+This approach works well with Python’s ``help()`` function, and with MkDocs once the **``preload``** capability is configured correctly.
+
+---
+
+Selected Solution
+-----------------
+
+We chose the **re-exporting** approach for now, as it keeps the user-facing API clean and intuitive.
+
+See this PR for implementation details:  
+`InstituteforDiseaseModeling/laser-generic#59 <https://github.com/InstituteforDiseaseModeling/laser-generic/pull/59>`_
+
+---
+
+Known Limitations
+-----------------
+
+- Module-level docstrings are not currently promoted.
+- Certain datatypes or functions with generic names (e.g., ``seed``) may not propagate correctly.
