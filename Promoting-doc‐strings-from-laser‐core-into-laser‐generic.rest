@@ -1,11 +1,14 @@
 Problem Statement
 -----------------
 
-We wanted to find a way to surface the docstrings defined in **``laser-core``** directly within **``laser-generic``**, so that both the ``help()`` output and the generated MkDocs documentation present a unified *“single canvas”* experience.
+We wanted to find a way to surface the docstrings defined in ``laser-core`` directly within ``laser-generic``, so that both the ``help()`` output and the generated MkDocs documentation present a unified *“single canvas”* experience.
 
 Without this, users must frequently switch between the ``laser-core`` and ``laser-generic`` documentation and remember which module defines a particular class or function — which disrupts the reading flow and increases cognitive load.
 
----
+.. raw:: html
+
+   <hr>
+
 
 Solution Options
 ----------------
@@ -46,7 +49,9 @@ For example, in ``laser_generic/__init__.py``::
 
 This approach works well with Python’s ``help()`` function, and with MkDocs once the **``preload``** capability is configured correctly.
 
----
+.. raw:: html
+
+   <hr>
 
 Selected Solution
 -----------------
@@ -56,7 +61,9 @@ We chose the **re-exporting** approach for now, as it keeps the user-facing API 
 See this PR for implementation details:  
 `InstituteforDiseaseModeling/laser-generic#59 <https://github.com/InstituteforDiseaseModeling/laser-generic/pull/59>`_
 
----
+.. raw:: html
+
+   <hr>
 
 Known Limitations
 -----------------
