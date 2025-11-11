@@ -51,6 +51,7 @@ Trying again with custom docker image...
 - Spent hours building my own image with everything (plugins, etc.).
 - Still needs to have laser-generic installed in it for build.
 - Installing laser-core@0.7.0 fails because we aren't hosting one on the same platform as we're building our docker image in.
+- Was finally able to get a docker image with everything installed including an 'any' platform version of laser-core@0.7.0 and gdal libraries, and did a PDF build which too 1000 seconds. But it only had a few pages, no notebooks, and no API reference. 
 
 ***
 
