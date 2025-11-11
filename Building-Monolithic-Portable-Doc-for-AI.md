@@ -32,7 +32,9 @@ Using Python 3.12.11 environment at: /Users/jonathanbloedow/.venvs/lg-unifiedns
   ╰─▶ Because mkdocs-combine was not found in the package registry and you require mkdocs-combine, we can conclude that your requirements are unsatisfiable.
 ```
 
-`mkdocs-combine` actually seems to be a real but obscure third party package. Continuing to see if it can be used as advertised and if it works for what we want. It seems like it's specifically oriented towards building a single portable doc not just merging doc sets.
+`mkdocs-combine` actually seems to be a real but obscure third party package. Continuing to see if it can be used as advertised and if it works for what we want. It seems like it's specifically oriented towards building a single portable doc not just merging doc sets. Spent a few hours trying to get this to work. Seems like it gets really close, but no cigar. Looks like it stopped being maintained back in 2016.
+
+Nope. 
 
 ### Save-as-HTML (or Export as PDF)
 
@@ -41,6 +43,11 @@ Using Python 3.12.11 environment at: /Users/jonathanbloedow/.venvs/lg-unifiedns
 ### Zip It
 
 - Tried just zipping up site and uploading it to JENNER-IC. It claims it can unbundle it and parse everything, but it was clear it was going to behave differently and the responses to basic laser-generic prompts produced results that suggested it actually couldn't grok the docs.
+
+### WeazyPrint PDF
+
+Trying again with custom docker image...
+
 
 ***
 
