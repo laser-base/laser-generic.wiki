@@ -32,6 +32,8 @@ Using Python 3.12.11 environment at: /Users/jonathanbloedow/.venvs/lg-unifiedns
   ╰─▶ Because mkdocs-combine was not found in the package registry and you require mkdocs-combine, we can conclude that your requirements are unsatisfiable.
 ```
 
+`mkdocs-combine` actually seems to be a real but obscure third party package. Continuing to see if it can be used as advertised and if it works for what we want. It seems like it's specifically oriented towards building a single portable doc not just merging doc sets.
+
 ### Save-as-HTML (or Export as PDF)
 
 - This only seems to generate a file for the page in the browser. At least in Safari. Does Firefox really have a plugin/extension which turns the entire page with all the links into a single file???
