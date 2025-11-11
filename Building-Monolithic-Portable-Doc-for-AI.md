@@ -19,7 +19,29 @@ Some notes on finally getting a monolithic (though laser-generic only) PDF of th
 Branch: https://github.com/InstituteforDiseaseModeling/laser-generic/tree/portable_doc_build_for_jenner
 
 # Things that didn't work.
-- MkDocs
+
+## MkDocs
+
+### mkdocs-combine
+
+```
+uv pip install mkdocs-combine
+
+Using Python 3.12.11 environment at: /Users/jonathanbloedow/.venvs/lg-unifiedns
+  × No solution found when resolving dependencies:
+  ╰─▶ Because mkdocs-combine was not found in the package registry and you require mkdocs-combine, we can conclude that your requirements are unsatisfiable.
+```
+
+### Save-as-HTML (or Export as PDF)
+
+- This only seems to generate a file for the page in the browser. At least in Safari. Does Firefox really have a plugin/extension which turns the entire page with all the links into a single file???
+
+***
+
+Wall of Text of GPT suggestions below.
+
+***
+
 
 <head></head><p style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);">✅ You are absolutely right — MkDocs Material + mkdocstrings produces a<span class="Apple-converted-space"> </span><strong>beautiful dynamic site</strong>, but by default it builds a<span class="Apple-converted-space"> </span><em>multi-page static site</em>, not a single self-contained artifact.</p><p style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);">Let’s clarify what’s possible and how far you can go 👇</p><hr style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><h2 style="font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);">🧭 What you<span class="Apple-converted-space"> </span><em>can</em><span class="Apple-converted-space"> </span>and<span class="Apple-converted-space"> </span><em>can’t</em><span class="Apple-converted-space"> </span>do</h2>
 Output type | Supported directly by MkDocs? | Notes
