@@ -36,6 +36,10 @@ Using Python 3.12.11 environment at: /Users/jonathanbloedow/.venvs/lg-unifiedns
 
 - This only seems to generate a file for the page in the browser. At least in Safari. Does Firefox really have a plugin/extension which turns the entire page with all the links into a single file???
 
+### Zip It
+
+- Tried just zipping up site and uploading it to JENNER-IC. It claims it can unbundle it and parse everything, but it was clear it was going to behave differently and the responses to basic laser-generic prompts produced results that suggested it actually couldn't grok the docs.
+
 ***
 
 Wall of Text of GPT suggestions below.
