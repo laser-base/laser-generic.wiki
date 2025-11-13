@@ -1,4 +1,4 @@
-Some notes on finally getting a monolithic (though laser-generic only) PDF of the docs as an input to JENNER-IC.
+Some notes on finally getting a monolithic (though laser-generic only) PORTABLE (PDF) of the docs as an input to JENNER-IC. Note that this is all mostly the same for HTML or PDF format. The point is a single portable document.
 
 **Note: THIS WAS HARD.**
 
