@@ -22,3 +22,16 @@ Notes: I had to comment out the call to initialize() -- it's not a member functi
 ```model.network = G  # attach migration network```
 instead of this
 ```model.patches.network = G  # attach migration network```
+
+# Points of Emphasis
+
+- Different model types (SI, SIS, SIR, etc.)
+- Demographics:
+  - Age structrue
+  - Births
+  - Mortality
+- All things spatial:
+  - Scenario creation
+  - Migration
+  - Reporting
+  - Visualization
