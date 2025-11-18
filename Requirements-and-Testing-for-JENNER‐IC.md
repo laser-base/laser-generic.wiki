@@ -1,4 +1,4 @@
-# List of JENNER-iC prompts which should should produce excellent code responses:
+# List of JENNER-IC prompts which should should produce excellent code responses:
 
 This page is intended to capture our actual expectations (verging on requirements) for the LASER (-generic) AI known as JENNER-IC, as a set of prompts which need to "work", where "work" means produce "good answers". In the case of code, "good answers" are working code which fully exploit LASER documents.
 
