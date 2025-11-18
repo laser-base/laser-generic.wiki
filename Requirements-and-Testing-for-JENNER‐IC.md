@@ -23,6 +23,9 @@ Notes: I had to comment out the call to initialize() -- it's not a member functi
 instead of this
 ```model.patches.network = G  # attach migration network```
 
+## "Give me a step-by-step guide to learning LASER (with code)"
+
+
 # Points of Emphasis
 
 - Different model types (SI, SIS, SIR, etc.)
