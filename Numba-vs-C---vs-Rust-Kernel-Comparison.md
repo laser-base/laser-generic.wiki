@@ -2,6 +2,8 @@ Three kernel scenarios, three backends, single-threaded baselines for each,
 two RNG choices for Numba and C++, swept across four orders of magnitude
 of agent count.
 
+Sample code in the [native-perf branch](https://github.com/laser-base/laser-generic/tree/native-perf/perf).
+
 ## Scenarios
 
 Each mirrors a real kernel in `src/laser/generic/components.py`:
